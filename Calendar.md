@@ -1,1 +1,1 @@
-https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York
+https://goo.gl/bCe9pe
