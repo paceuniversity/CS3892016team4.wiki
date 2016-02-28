@@ -5,8 +5,7 @@ E-mail: peterli1995@hotmail.com
 
 Role: Scrum Development Team
 
-
-
+--
 
 Name: Frank Fico
 
@@ -15,6 +14,7 @@ ff74880n@pace.edu
 
 Role: Scrum Team Member
 
+--
 
 Name:
 
