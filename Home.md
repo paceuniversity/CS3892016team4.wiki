@@ -4,4 +4,4 @@ Project Name:
 
 Team
 
-[Proposal Draft](https://github.com/paceuniversity/CS3892016team4/wiki/Proposal-draft)
+[Idea Proposal](https://github.com/paceuniversity/CS3892016team4/wiki/Idea-Proposal)
