@@ -1,3 +1,1 @@
-Zika virus awareness - Our project goal is raise awareness of Zika virus by giving all the information regarding disease transmition, prevention, treatment and recent news. Also possible additional functions such as providing methods to help users check how much they know about the issue with quizzes, games or something related.
-
-Why our app is needed and why Android - Our app is needed because with the increase in tourism and the ongoing outbreak of Zika virus, it is necessary to raise people's awareness of the illness since it will affect more and more people. Since the majority of the mobile market is dominated by android in our targeted user group's country(Brazil). Having a android app to promote Zika virus awareness would be the most effective way to raise awareness through mobile devices. 
+https://docs.google.com/document/d/1PEZ1KMwuJLpTc2-wrfTA3E1ymct4YDyFb6WJNxe-L2Y/edit
