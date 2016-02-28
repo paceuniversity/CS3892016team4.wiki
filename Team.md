@@ -8,12 +8,12 @@ Role: Scrum Development Team
 
 
 
-Name:
+Name: Frank Fico
 
-E-Mail:
+E-Mail: ocifico@gmail.com
+ff74880n@pace.edu
 
-Role: Scrum Development Team
-
+Role: Scrum Team Member
 
 
 Name:
