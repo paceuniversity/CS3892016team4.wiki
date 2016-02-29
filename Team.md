@@ -3,7 +3,7 @@ Name: Hongyuan Li(Peter)
 E-mail: peterli1995@hotmail.com
        hl54875n@pace.edu
 
-Role: Scrum Development Team
+Role: Scrum Team Member
 
 --
 
