@@ -16,9 +16,10 @@ Role: Scrum Team Member
 
 --
 
-Name:
+Name: Luiz Fernando da Silva Cieslak
 
-E-Mail:
+E-Mail: cieslakluiz@gmail.com
+ld28155n@pace.edu
 
-Role: Scrum Development Team
+Role: Product Owner
 
