@@ -1,10 +1,10 @@
 # Idea Proposal - Building apps for Brazil
  
  
-##What is the name of the app you want to develop? (Tentative name)
+##What is the name of the app you want to develop?
 zikAlert
  
-##What is the app you want to develop? (Description in less than 250 words)
+##What is the app you want to develop?
 
 Zika virus awareness - Our project goal is raise awareness of Zika virus by giving all the information regarding disease transmission, prevention, treatment and recent news. Also possible additional functions such as providing methods to help users check how much they know about the issue with quizzes, games or something related.
  
