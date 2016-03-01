@@ -40,6 +40,10 @@ Role: Product Owner
 [Architecture & Design](https://github.com/paceuniversity/CS3892016team4/wiki/Architecture-&-Design)
 
 
+### Product Backlog
+[Product Backlog](https://github.com/paceuniversity/CS3892016team4/wiki/Product-Backlog)
+
+
 ### Tools
 Android Studio
 
