@@ -1,7 +1,7 @@
 # Idea Proposal - Building apps for Brazil
  
  
-#What is the name of the app you want to develop? (Tentative name)
+##What is the name of the app you want to develop? (Tentative name)
 zikAlert
  
 ##What is the app you want to develop? (Description in less than 250 words)
