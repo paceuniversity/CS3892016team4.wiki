@@ -16,6 +16,7 @@ Role: Scrum Team Member
 
 --
 
+![](https://avatars1.githubusercontent.com/u/14146176?v=3&s=460)
 Name: Luiz Fernando da Silva Cieslak
 
 E-Mail: cieslakluiz@gmail.com
