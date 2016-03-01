@@ -3,7 +3,7 @@
 
 [Idea Proposal](https://github.com/paceuniversity/CS3892016team4/wiki/Idea-Proposal)
 
-# Calendar
+### Calendar
 [Calendar](https://github.com/paceuniversity/CS3892016team4/wiki/Calendar)
 
 
