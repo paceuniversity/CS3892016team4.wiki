@@ -1,5 +1,4 @@
-### Team
-[Team](https://github.com/paceuniversity/CS3892016team4/wiki/Team)
+### Team (https://github.com/paceuniversity/CS3892016team4/wiki/Team)
 
 Name: Hongyuan Li(Peter)
 
