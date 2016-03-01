@@ -36,6 +36,10 @@ Role: Product Owner
 [Communications](https://github.com/paceuniversity/CS3892016team4/wiki/Communications)
 
 
+### Architecture & Design
+[Architecture & Design](https://github.com/paceuniversity/CS3892016team4/wiki/Architecture-&-Design)
+
+
 ### Tools
 Android Studio
 
