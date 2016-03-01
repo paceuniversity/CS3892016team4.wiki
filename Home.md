@@ -32,5 +32,9 @@ Role: Product Owner
 [Calendar](https://github.com/paceuniversity/CS3892016team4/wiki/Calendar)
 
 
+### Communications
+[Communications](https://github.com/paceuniversity/CS3892016team4/wiki/Communications)
+
+
 ### Process description
 •	Reflection on the process used during the project (to be done at the end of the semester)
