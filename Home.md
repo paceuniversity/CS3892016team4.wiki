@@ -34,9 +34,9 @@ Role: Product Owner
 
 ### Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-1)
---
+
 [Sprint 2](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-2)
---
+
 [Sprint 3](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-3)
 
 
