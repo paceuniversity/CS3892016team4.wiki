@@ -57,7 +57,7 @@ Android Studio
 
 
 ### Content
-[Issues](https://github.com/paceuniversity/CS3892016team4/issues)
+[Issues](https://github.com/paceuniversity/CS3892016team4/wiki/Content)
 
 
 ### Process description
