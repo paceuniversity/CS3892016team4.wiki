@@ -49,7 +49,7 @@ Role: Product Owner
 
 
 ### Product Backlog
-[Product Backlog](https://github.com/paceuniversity/CS3892016team4/wiki/Product-Backlog)
+[Issues](https://github.com/paceuniversity/CS3892016team4/issues)
 
 
 ### Tools
