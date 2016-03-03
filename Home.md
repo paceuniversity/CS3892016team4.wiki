@@ -29,7 +29,7 @@ Role: Product Owner
 [Idea Proposal](https://github.com/paceuniversity/CS3892016team4/wiki/Idea-Proposal)
 
 ### Calendar
-[Calendar](https://github.com/paceuniversity/CS3892016team4/wiki/Calendar)
+[Calendar](https://goo.gl/bCe9pe)
 
 
 ### Sprints
