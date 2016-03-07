@@ -1,6 +1,6 @@
 ### Team
 
-![](blob:https%3A//drive.google.com/e75287b7-a9ec-4ffd-a4c0-805399f7fa6b)
+![](http://imgur.com/rIluvXQ)
 
 In order:
 
