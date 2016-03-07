@@ -10,6 +10,7 @@ E-Mail: ocifico@gmail.com
 ff74880n@pace.edu
 
 Role: Scrum Team Member
+
 --
 Name: Luiz Fernando da Silva Cieslak
 
