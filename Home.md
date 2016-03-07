@@ -1,6 +1,6 @@
 ### Team
 
-![](https://drive.google.com/file/d/0B4Pk-Ci9Ob5WRzlBWUZ6clJyQU0/view?usp=sharing)
+![](blob:https%3A//drive.google.com/e75287b7-a9ec-4ffd-a4c0-805399f7fa6b)
 
 In order:
 
