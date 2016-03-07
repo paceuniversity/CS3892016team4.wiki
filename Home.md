@@ -1,13 +1,8 @@
-### [Team](https://github.com/paceuniversity/CS3892016team4/wiki/Team)
+### Team
 
-Name: Hongyuan Li(Peter)
+![](https://drive.google.com/file/d/0B4Pk-Ci9Ob5WRzlBWUZ6clJyQU0/view?usp=sharing)
 
-E-mail: peterli1995@hotmail.com
-       hl54875n@pace.edu
-
-Role: Scrum Team Member
-
---
+In order:
 
 Name: Frank Fico
 
@@ -15,7 +10,6 @@ E-Mail: ocifico@gmail.com
 ff74880n@pace.edu
 
 Role: Scrum Team Member
-
 --
 Name: Luiz Fernando da Silva Cieslak
 
@@ -24,6 +18,13 @@ ld28155n@pace.edu
 
 Role: Product Owner
 
+--
+Name: Hongyuan Li(Peter)
+
+E-mail: peterli1995@hotmail.com
+       hl54875n@pace.edu
+
+Role: Scrum Team Member
 
 ### Idea Proposal
 [Idea Proposal](https://github.com/paceuniversity/CS3892016team4/wiki/Idea-Proposal)
@@ -31,6 +32,8 @@ Role: Product Owner
 ### Calendar
 [Calendar](https://goo.gl/bCe9pe)
 
+### Product Backlog
+[Product Backlog] (https://github.com/paceuniversity/CS3892016team4/wiki/Product-Backlog)
 
 ### Sprints
 [Sprint 1](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-1)
