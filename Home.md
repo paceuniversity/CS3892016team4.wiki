@@ -1,6 +1,6 @@
 ### Team
 
-![](http://imgur.com/rIluvXQ)
+![](http://i.imgur.com/rIluvXQ.jpg)
 
 In order:
 
