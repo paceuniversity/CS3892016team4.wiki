@@ -55,7 +55,7 @@ Role: Scrum Master
 
 
 ### Product Backlog
-[Preliminary Work](http://imgur.com/9Mb8gQL)
+[Preliminary Work](https://github.com/paceuniversity/CS3892016team4/wiki/Preliminary-Work)
 
 [Issues](https://github.com/paceuniversity/CS3892016team4/issues)
 
