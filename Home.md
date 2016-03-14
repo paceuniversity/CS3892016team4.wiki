@@ -50,7 +50,7 @@ Role: Scrum Master
 [Sprint 3](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-3)
 
 
-### [Communications](https://github.com/paceuniversity/CS3892016team4/wiki/Communications)
+### Communications
 
 + Emails
 + Slack.com
