@@ -1,3 +1,7 @@
-To communicate. We use E-mails, Slack.com, Facebook group chat and also face to face.
+We are using:
++ E-mails
++ [Slack] (https://slack.com/)
++ [Facebook Messenger] (https://www.messenger.com/)
++ Face-to-face meetings
 
-Slack: https://cs3892016.slack.com/messages/team_4/
+Slack team link: https://cs3892016.slack.com/messages/team_4/
