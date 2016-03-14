@@ -40,18 +40,18 @@ Role: Scrum Master
 [Calendar](https://goo.gl/bCe9pe)
 
 ### Product Backlog
-+[Product Backlog] (https://github.com/paceuniversity/CS3892016team4/wiki/Product-Backlog)
++ [Product Backlog] (https://github.com/paceuniversity/CS3892016team4/wiki/Product-Backlog)
 
-+[Preliminary Work](https://github.com/paceuniversity/CS3892016team4/wiki/Preliminary-Work)
++ [Preliminary Work](https://github.com/paceuniversity/CS3892016team4/wiki/Preliminary-Work)
 
-+[Issues](https://github.com/paceuniversity/CS3892016team4/issues)
++ [Issues](https://github.com/paceuniversity/CS3892016team4/issues)
 
 ### Sprints
-+[Sprint 1](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-1)
++ [Sprint 1](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-1)
 
-+[Sprint 2](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-2)
++ [Sprint 2](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-2)
 
-+[Sprint 3](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-3)
++ [Sprint 3](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-3)
 
 
 ### Communications
