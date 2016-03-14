@@ -50,9 +50,12 @@ Role: Scrum Master
 [Sprint 3](https://github.com/paceuniversity/CS3892016team4/wiki/Sprint-3)
 
 
-### Communications
-[Communications](https://github.com/paceuniversity/CS3892016team4/wiki/Communications)
+### [Communications](https://github.com/paceuniversity/CS3892016team4/wiki/Communications)
 
++ Emails
++ Slack.com
++ Facebook Messenger
++ Face-to-Face meetings
 
 ### Architecture & Design
 [Architecture & Design](https://github.com/paceuniversity/CS3892016team4/wiki/Architecture-&-Design)
@@ -66,8 +69,9 @@ Role: Scrum Master
 
 ### Tools
 
-+ Android Studio
-+ Google Docs
+Tools that we are using in our project:
++ [Android Studio] (http://developer.android.com/sdk/index.html)
++ [Google Docs] (https://docs.google.com/)
 
 
 ### Content
