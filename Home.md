@@ -65,6 +65,8 @@ Tools we have used during development:
 
 Android Studio
 
+Google Docs
+
 
 ### Content
 [Issues](https://github.com/paceuniversity/CS3892016team4/wiki/Content)
