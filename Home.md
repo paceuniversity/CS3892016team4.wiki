@@ -65,11 +65,9 @@ Role: Scrum Master
 
 
 ### Tools
-Tools we have used during development:
 
-Android Studio
-
-Google Docs
++ Android Studio
++ Google Docs
 
 
 ### Content
