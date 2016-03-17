@@ -1,12 +1,3 @@
-•	Sprint Planning / Goal
-•	Scrums
-o	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Demo & Retrospectives (the demo has a video)
-•	Code
-o	Link to the code. Be sure that all team members contribute to the code.
-•	Testing
-o	Link to bug reports organized by sprint
-o	Testing report
-•	Auditing
-o	Red/orange/green status
-o	Auditing report
++ [Sprint Planning](https://docs.google.com/document/d/1zJBF_367hAvqX9Wk_38QOEGIkEkMsAaSX7l3GeUUl38/edit?usp=sharing)
+
+In the Sprint Planning, we divided the User Stories into tasks that could be seen in the [Issues](https://github.com/paceuniversity/CS3892016team4/issues) page.
