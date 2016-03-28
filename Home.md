@@ -66,10 +66,7 @@ Role: Scrum Master
 
 ### Tools
 
-Tools that we are using in our project:
-+ [Android Studio] (http://developer.android.com/sdk/index.html)
-+ [Google Docs] (https://docs.google.com/)
-
+[Tools](https://github.com/paceuniversity/CS3892016team4/wiki/Tools)
 
 ### Content
 [Issues](https://github.com/paceuniversity/CS3892016team4/wiki/Content)
