@@ -2,8 +2,8 @@
 
 In the Sprint Planning, we divided the User Stories into tasks that could be seen in the [Issues](https://github.com/paceuniversity/CS3892016team4/issues) page.
 
-### Scrum
-
+## Scrum
+---
 #### 3/28 - Scrum
 
 ##### Hongyuan Li
