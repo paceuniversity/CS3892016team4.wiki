@@ -19,7 +19,7 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 
 ###### Luiz Cieslak
 >1. I studied the Android Support Library v4 and v7 and analyze which way was best to implement our project and reach the minimum API level.
->2. Test and implement how the information details is going to open in the app
+>2. Test and implement how the information details is going to open in the app.
 >3. Other projects and class assignments pending.
 
 -----
@@ -27,6 +27,6 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 ### 3/30 - Scrum
 
 ##### Frank Fico
->1.  
->2.  
->3.  
+>1.  I continued to work on my tasks related to the development and design of my respective parts of the application.
+>2.  Until the next Scrum, I will continue to iterate on designs for the Checklist and To-do tabs within our application until I develop one that I find to be adequate.
+>3.  No obstacles at present other than other class assignments and my own standards for quality.
