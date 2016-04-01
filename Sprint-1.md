@@ -5,3 +5,12 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 ### Scrum
 
 3/28 Scrum
+
+Hongyuan 
+
+1.Since last time, I did part of the research task that I was assigned to
+
+2.Until the next Scrum I will finish the research task and provide a Word document.
+
+3.There are currently no obstacles that are impeding my progress.
+
