@@ -26,6 +26,11 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 
 ### 3/30 - Scrum
 
+##### Hongyuan Li
+>1.  Since last scrum I finished all the research needed.
+>2.  Until the next scrum I will be working on filling the information into the design chosen in Information tab, make tests about how it’s going to look and make adjustments if necessary.
+>3.  Currently no obstacles are impending my progress.
+
 ##### Frank Fico
 >1.  I continued to work on my tasks related to the development and design of my respective parts of the application.
 >2.  Until the next Scrum, I will continue to iterate on designs for the Checklist and To-do tabs within our application until I develop one that I find to be adequate.
