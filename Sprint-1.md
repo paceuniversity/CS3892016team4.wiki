@@ -31,7 +31,7 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2.  Until the next Scrum, I will continue to iterate on designs for the Checklist and To-do tabs within our application until I develop one that I find to be adequate.
 >3.  No obstacles at present other than other class assignments and my own standards for quality.
 
-###### Luiz Cieslak
+##### Luiz Cieslak
 >1. Create a way to open an information detail by open a new activity. our project and reach the minimum API level.
 >2. Implement the settings page for the checklist and implement the alarm.
 >3. See how it works to make the app running in the background to activate the alarm and check permission issues.
