@@ -21,7 +21,9 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >1. I studied the Android Support Library v4 and v7 and analyze which way was best to implement our project and reach the minimum API level.
 >2. Test and implement how the information details is going to open in the app
 >3. Other projects and class assignments pending.
+
 -----
+
 ### 3/30 - Scrum
 
 ##### Frank Fico
