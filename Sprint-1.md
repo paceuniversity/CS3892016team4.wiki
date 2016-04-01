@@ -5,7 +5,7 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 ## Scrum
 ---
 
-#### 3/28 - Scrum
+### 3/28 - Scrum
 
 ##### Hongyuan Li
 >1.  Since last time, I did part of the research task that I was assigned to
