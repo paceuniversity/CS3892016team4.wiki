@@ -55,6 +55,10 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2. Implement Notifications and AlarmManager.
 >3. Lack of time to test and debug.
 
+#### Frank Fico
+>1.  I have been working on the checklist and its related tasks.
+>2.  I will continue working on the tasks that I was assigned.
+>3.  Computer crashed and I lost a good bit of progress.
 
 Sprint Retrospective (DRAFT)
 
@@ -64,7 +68,7 @@ US done: 1, 6, 8, 23, 24.
 
 We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
 
-Start doing : face-to-face meetings, set a fixed hour in the week to work on the project, 
+Start doing: face-to-face meetings, set a fixed hour in the week to work on the project, 
 
 Stop doing: Rely too much in online Messenger, procastinate, don't focus on the work
 
