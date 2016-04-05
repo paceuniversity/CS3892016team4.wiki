@@ -60,26 +60,36 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2.  I will continue working on the tasks that I was assigned.
 >3.  Computer crashed and I lost a good bit of progress.
 
+
 -----
+
 
 ### Sprint Retrospective (DRAFT)
 
-User stories planned: 11 US
-User stories implemented: 1, 6, 8, 23, 24.
+User stories planned: 11 in total
+User stories implemented: 1, 6, 8, 23, 24
 
 
 We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
 
 Relative to what we completed by the end of our first sprint, it is clear that we slightly overestimated our velocity.  That being said, we weren't severely
 
-What we should start: face-to-face meetings, set a fixed hour in the week to work on the project, 
+##### What we should start:
+>Holding more face-to-face meetings can promote the development of a more quality application and keep everyone on the same page
 
-What we should stop: 
+>Setting a fixed time slot during the week for us to work on the project, either remotely or in person
+
+##### What we should stop: 
 >Relying too much on online correspondence to both assign and discuss tasks
->Procrastinating; though it goes without saying, a lot of the stress of quality assurance could be relieved if we did more work sooner rather than later
->Lacking focus;
 
-What we should continue: Having a good communication and help the teammates.
+>Procrastinating; though it goes without saying, a lot of the stress of quality assurance could be relieved if we did more work sooner rather than later
+
+>Lacking focus; a very general self-critique but altogether relevant, especially during time sensitive tasks
+
+##### What we should continue: 
+>Maintaining good communication between one another
+
+>Showing availability so as to help one another as needed
 
 # Burndown Chart
 
