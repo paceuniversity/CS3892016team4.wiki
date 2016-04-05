@@ -41,7 +41,14 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2. Implement the settings page for the checklist and implement the alarm.
 >3. See how it works to make the app running in the background to activate the alarm and check permission issues.
 
+-----
 
+### 4/4 - Scrum
+
+##### Hongyuan Li
+>1. I continued to work on task 4 and 5.
+>2. Till next scrum i will try to finish the tasks I was assigned to.
+>3. Adding image to the cardview
 
 Sprint Retrospective
 
