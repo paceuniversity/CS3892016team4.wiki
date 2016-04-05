@@ -50,7 +50,27 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2. Till next scrum i will try to finish the tasks I was assigned to.
 >3. Adding image to the cardview
 
-Sprint Retrospective
+##### Luiz Cieslak
+>1. I worked on the SettingsActivity.
+>2. Implement Notifications and AlarmManager.
+>3. Lack of time to test and debug.
+
+
+Sprint Retrospective (DRAFT)
 
 US planned: 11 US
 US done: 1, 6, 8, 23, 24.
+
+
+We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
+
+Start doing : face-to-face meetings, set a fixed hour in the week to work on the project, 
+
+Stop doing: Rely too much in online Messenger, procastinate, don't focus on the work
+
+Continue doing: Having a good communication and help the teammates.
+
+# Burndown Chart
+
+(end of draft)
+
