@@ -55,24 +55,31 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2. Implement Notifications and AlarmManager.
 >3. Lack of time to test and debug.
 
-#### Frank Fico
+##### Frank Fico
 >1.  I have been working on the checklist and its related tasks.
 >2.  I will continue working on the tasks that I was assigned.
 >3.  Computer crashed and I lost a good bit of progress.
 
-Sprint Retrospective (DRAFT)
+-----
 
-US planned: 11 US
-US done: 1, 6, 8, 23, 24.
+### Sprint Retrospective (DRAFT)
+
+User stories planned: 11 US
+User stories implemented: 1, 6, 8, 23, 24.
 
 
 We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
 
-Start doing: face-to-face meetings, set a fixed hour in the week to work on the project, 
+Relative to what we completed by the end of our first sprint, it is clear that we slightly overestimated our velocity.  That being said, we weren't severely
 
-Stop doing: Rely too much in online Messenger, procastinate, don't focus on the work
+What we should start: face-to-face meetings, set a fixed hour in the week to work on the project, 
 
-Continue doing: Having a good communication and help the teammates.
+What we should stop: 
+>Relying too much on online correspondence to both assign and discuss tasks
+>Procrastinating; though it goes without saying, a lot of the stress of quality assurance could be relieved if we did more work sooner rather than later
+>Lacking focus;
+
+What we should continue: Having a good communication and help the teammates.
 
 # Burndown Chart
 
