@@ -41,3 +41,9 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 >2. Implement the settings page for the checklist and implement the alarm.
 >3. See how it works to make the app running in the background to activate the alarm and check permission issues.
 
+
+
+Sprint Retrospective
+
+US planned: 11 US
+US done: 1, 6, 8, 23, 24.
