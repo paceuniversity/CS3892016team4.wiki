@@ -93,5 +93,4 @@ Relative to what we completed by the end of our first sprint, it is clear that w
 
 # Burndown Chart
 
-(end of draft)
-
+![](http://i.imgur.com/cMQ3DOY.png)
