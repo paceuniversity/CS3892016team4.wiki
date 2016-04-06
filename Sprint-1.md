@@ -64,9 +64,10 @@ In the Sprint Planning, we divided the User Stories into tasks that could be see
 -----
 
 
-### Sprint Retrospective (DRAFT)
+### Sprint Retrospective
 
 User stories planned: 11 in total
+
 User stories implemented: 1, 6, 8, 23, 24
 
 
