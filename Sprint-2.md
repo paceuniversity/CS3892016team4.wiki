@@ -3,7 +3,7 @@ Sprint 2
 ## Scrums
 ----
 
-### 3/28 - Scrum
+### 4/11 - Scrum
 
 ##### Hongyuan Li
 >1.  Since last time, I did part of the research task that I was assigned to
