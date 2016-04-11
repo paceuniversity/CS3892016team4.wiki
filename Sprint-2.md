@@ -11,9 +11,9 @@ Sprint 2
 >3.  
 
 ##### Frank Fico
->1.  
->2.  
->3.  
+>1.  I have made headway on the checklist since our last sprint but I am waiting to address the recent task assigned to me pertaining the checklist before I make an official commit to the project.
+>2.  Adding dynamic functionality to the checklist to make it more user-friendly / accessible.
+>3.  Figuring out how to add that aforementioned functionality.
 
 ##### Luiz Cieslak
 >1. I searched for News API that could fit our requirements, implemented it into the news tab.
