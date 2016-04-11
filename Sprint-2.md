@@ -6,9 +6,9 @@ Sprint 2
 ### 4/11 - Scrum
 
 ##### Hongyuan Li
->1.  
->2.  
->3.  
+>1. I have filled the information tab with contents.
+>2. Research about enhancing the UI of the information tab and its activities.
+>3. Adjusting the size and spacing of the text and images.
 
 ##### Frank Fico
 >1.  I have made headway on the checklist since our last sprint but I am waiting to address the recent task assigned to me pertaining the checklist before I make an official commit to the project.
