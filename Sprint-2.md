@@ -19,3 +19,76 @@ Sprint 2
 >1. I searched for News API that could fit our requirements, implemented it into the news tab.
 >2. Make the news "clickable" and direct to the full article link and give the option to share.
 >3. Research how to make it in an Android system.
+
+-----
+
+### 4/13 - Scrum
+
+##### Hongyuan Li
+>1.  
+>2.  
+>3.  
+
+##### Frank Fico
+>1.  
+>2.  
+>3.  
+
+##### Luiz Cieslak
+>1. 
+>2. 
+>3. 
+
+-----
+
+### 4/18 - Scrum
+
+##### Hongyuan Li
+>1. 
+>2. 
+>3. 
+
+##### Luiz Cieslak
+>1. 
+>2. 
+>3. 
+
+##### Frank Fico
+>1.  
+>2.  
+>3.  
+
+
+-----
+
+
+### Sprint Retrospective
+
+User stories planned: 
+
+User stories implemented: 
+
+
+We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
+
+Relative to what we completed by the end of our first sprint, it is clear that we slightly overestimated our velocity.  That being said, we weren't severely
+
+##### What we should start:
+>Holding more face-to-face meetings can promote the development of a more quality application and keep everyone on the same page
+
+>Setting a fixed time slot during the week for us to work on the project, either remotely or in person
+
+##### What we should stop: 
+>Relying too much on online correspondence to both assign and discuss tasks
+
+>Procrastinating; though it goes without saying, a lot of the stress of quality assurance could be relieved if we did more work sooner rather than later
+
+>Lacking focus; a very general self-critique but altogether relevant, especially during time sensitive tasks
+
+##### What we should continue: 
+>Maintaining good communication between one another
+
+>Showing availability so as to help one another as needed
+
+# Burndown Chart
+[Burndown Chart](https://live.amcharts.com/cxZmY/)
