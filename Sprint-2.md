@@ -30,9 +30,9 @@ Sprint 2
 >3.  
 
 ##### Frank Fico
->1.  
->2.  
->3.  
+>1.  Did not accomplish much since the last scrum besides researching my task further and reviewing the project.
+>2.  I will not be making a commit this sprint due to my peers accomplishing much so far as the integration of a news API; as of right now, having that work is our primary focus and I do not want to potentially introduce code concurrent to its implementation that could potentially break the application.
+>3.  None, but this coming weekend will be busy due to important assignments due in other classes.
 
 ##### Luiz Cieslak
 >1. 
@@ -54,9 +54,9 @@ Sprint 2
 >3. 
 
 ##### Frank Fico
->1.  
->2.  
->3.  
+>1.  N/A; nearly all my spare time was spent on other classes.
+>2.  Finishing my tasks now that we have a stable build where the news API works.
+>3.  Poor time management on my part.
 
 
 -----
