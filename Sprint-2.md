@@ -70,14 +70,14 @@ User stories implemented: 2, 3, 4, 6, 10, 11, 12, 15, 20
 
 All things considered, we would say that this was a marked improvement over the last sprint; 
 
-We planned a lot since the user stories this sprint are all relatively small. 
-
-Relative to what we completed by the end of our first sprint, it is clear that we slightly overestimated our velocity.  That being said, we weren't severely
+We planned a lot since the user stories of this sprint are all relatively small. However, we haven't done all the user stories that we planned and overestimated our velocity very little this sprint. 
 
 ##### What we should start:
 >Holding more face-to-face meetings can promote the development of a more quality application and keep everyone on the same page
 
 >Setting a fixed time slot during the week for us to work on the project, either remotely or in person
+
+>Create branches on GitHub to avoid merge conflicts.
 
 ##### What we should stop: 
 >Relying too much on online correspondence to both assign and discuss tasks
@@ -93,3 +93,9 @@ Relative to what we completed by the end of our first sprint, it is clear that w
 
 # Burndown Chart
 [Burndown Chart](https://live.amcharts.com/cxZmY/)
+
+#Demo
+https://youtu.be/h1fllX23rWo
+
+#APK
+https://drive.google.com/open?id=0B4Pk-Ci9Ob5WcFVBc29rUnFtaTA
