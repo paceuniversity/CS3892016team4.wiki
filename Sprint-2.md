@@ -25,9 +25,9 @@ Sprint 2
 ### 4/13 - Scrum
 
 ##### Hongyuan Li
->1.  
->2.  
->3.  
+>1.  Fixed the scrolling on individual pages, went over information tabs for grammar.
+>2.  I intend to put in images to each card to make them more user-friendly.
+>3.  No difficulties.
 
 ##### Frank Fico
 >1.  Did not accomplish much since the last scrum besides researching my task further and reviewing the project.
@@ -35,27 +35,27 @@ Sprint 2
 >3.  None, but this coming weekend will be busy due to important assignments due in other classes.
 
 ##### Luiz Cieslak
->1. 
->2. 
->3. 
+>1. Made the news tabs clickable so they redirect to the user's chosen browser.
+>2. Work on fixing minor errors and details around the application.
+>3. No difficulties to speak of.
 
 -----
 
 ### 4/18 - Scrum
 
 ##### Hongyuan Li
->1. 
->2. 
->3. 
+>1. Added images and adjusted sizes; removed redundancy in headings.
+>2. Prepare for the upcoming demo, make sure my tasks are completed in full.
+>3. No difficulties.
 
 ##### Luiz Cieslak
->1. 
->2. 
->3. 
+>1. Made the news shareable on social media.
+>2. Prepare for the demo.
+>3. No difficulties.
 
 ##### Frank Fico
->1.  N/A; nearly all my spare time was spent on other classes.
->2.  Finishing my tasks now that we have a stable build where the news API works.
+>1.  N/A; nearly all my spare time was spent on other classes. Maintaining the wiki.
+>2.  Finishing my tasks now that we have a stable build where the news API works, prepare for the demo.
 >3.  Poor time management on my part.
 
 
