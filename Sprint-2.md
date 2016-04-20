@@ -70,7 +70,7 @@ User stories implemented: 2, 3, 4, 6, 10, 11, 12, 15, 20
 
 All things considered, we would say that this was a marked improvement over the last sprint; 
 
-We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
+We planned a lot since the user stories this sprint are all relatively small. 
 
 Relative to what we completed by the end of our first sprint, it is clear that we slightly overestimated our velocity.  That being said, we weren't severely
 
