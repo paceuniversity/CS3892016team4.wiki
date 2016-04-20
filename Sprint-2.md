@@ -64,10 +64,11 @@ Sprint 2
 
 ### Sprint Retrospective
 
-User stories planned: 14 in total
+User stories planned: 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16, 19, 20 (14 in total)
 
-User stories implemented: 2, 3, 4, 5, 10, 11, 12, 15, 20
+User stories implemented: 2, 3, 4, 6, 10, 11, 12, 15, 20
 
+All things considered, we would say that this was a marked improvement over the last sprint; 
 
 We planned a little too much comparing to our velocity. This is the first sprint, so we didn't have a estimate about our velocity.
 
