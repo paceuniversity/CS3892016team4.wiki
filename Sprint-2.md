@@ -66,7 +66,7 @@ Sprint 2
 
 User stories planned: 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16, 19, 20 (14 in total)
 
-User stories implemented: 2, 3, 4, 6, 10, 11, 12, 15, 20
+User stories implemented: 2, 3, 4, 5, 10, 11, 12, 15, 20
 
 All things considered, we would say that this was a marked improvement over the last sprint; 
 
