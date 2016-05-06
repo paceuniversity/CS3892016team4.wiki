@@ -1,3 +1,5 @@
+![](http://imgur.com/ZqsGUo1)
+
 * MainActivity: Tabbed activity with 3 tabs: Information, News and Checklist. Every tab has its fragment related that is managed by a FragmentPagerAdapter.
 
 * Information tab: A fragment with a list of CardViews, one for each section of information. When a CardView is clicked, it opens a new activity related to it.
