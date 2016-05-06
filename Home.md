@@ -68,9 +68,6 @@ Role: Scrum Master
 
 [Tools](https://github.com/paceuniversity/CS3892016team4/wiki/Tools)
 
-### Content
-[Issues](https://github.com/paceuniversity/CS3892016team4/wiki/Content)
-
 
 ### Process description
 •	Reflection on the process used during the project (to be done at the end of the semester)
