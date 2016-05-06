@@ -1,4 +1,4 @@
-![](http://imgur.com/ZqsGUo1)
+![](http://i.imgur.com/ZqsGUo1.png?1)
 
 * MainActivity: Tabbed activity with 3 tabs: Information, News and Checklist. Every tab has its fragment related that is managed by a FragmentPagerAdapter.
 
