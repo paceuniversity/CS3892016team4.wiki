@@ -63,24 +63,20 @@ Sprint 3
 
 ### Sprint Retrospective
 
-User stories planned: 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16, 19, 20 (14 in total)
+User stories planned: 7, 9, 13, 14, 16, 17, 18, 19, 21, 22 (10 in total)
 
-User stories implemented: 2, 3, 4, 5, 10, 11, 12, 15, 20
+User stories implemented: 13, 14, 16, 17, 18, 19
 
-All things considered, we would say that this was a marked improvement over the last sprint; 
+Less velocity than the last sprint, due to largely just finishing off the remaining tasks; 
 
-We planned a lot since the user stories of this sprint are all relatively small. However, we haven't done all the user stories that we planned and overestimated our velocity very little this sprint. 
+We set a fixed meeting time since last sprint which improved are efficiency, there were much less bugs in our codes this sprint due to pair programming. Furthermore, creating brunches helped with merge conflicts we had in the previous sprint. 
 
 ##### What we should start:
->Holding more face-to-face meetings can promote the development of a more quality application and keep everyone on the same page
+>Holding even more face-to-face meetings can promote the development of a more quality application and keep everyone on the same page
 
->Setting a fixed time slot during the week for us to work on the project, either remotely or in person
-
->Create branches on GitHub to avoid merge conflicts.
+>Use testing method learned in class to test our apps.
 
 ##### What we should stop: 
->Relying too much on online correspondence to both assign and discuss tasks
-
 >Procrastinating; though it goes without saying, a lot of the stress of quality assurance could be relieved if we did more work sooner rather than later
 
 >Lacking focus; a very general self-critique but altogether relevant, especially during time sensitive tasks
@@ -91,10 +87,9 @@ We planned a lot since the user stories of this sprint are all relatively small.
 >Showing availability so as to help one another as needed
 
 # Burndown Chart
-[Burndown Chart](https://live.amcharts.com/cxZmY/)
+[Burndown Chart](http://i.imgur.com/3FGw0EW.png?1)
 
 #Demo
-https://youtu.be/h1fllX23rWo
+https://goo.gl/ojKHD6
 
 #APK
-https://drive.google.com/open?id=0B4Pk-Ci9Ob5WcFVBc29rUnFtaTA
