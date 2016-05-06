@@ -91,5 +91,6 @@ We set a fixed meeting time since last sprint which improved are efficiency, the
 
 #Demo
 https://goo.gl/V4zkGT
++ [Link to the presentation slides] (https://goo.gl/x0oXUP)
 
 #APK
