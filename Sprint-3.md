@@ -19,6 +19,7 @@ Sprint 3
 >1. Changed the Information Tab layout to GridView
 >2. Put a button to open the quiz
 >3. ScrollView and Layout issues.
+
 -----
 
 ### 4/27 - Scrum
