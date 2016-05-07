@@ -16,9 +16,9 @@ Sprint 3
 >3. 
 
 ##### Luiz Cieslak
->1. 
->2. 
->3. 
+>1. Changed the Information Tab layout to GridView
+>2. Put a button to open the quiz
+>3. ScrollView and Layout issues.
 -----
 
 ### 4/27 - Scrum
@@ -34,9 +34,9 @@ Sprint 3
 >3. 
 
 ##### Luiz Cieslak
->1. 
->2. 
->3. 
+>1. I put a button to link to the quiz
+>2. Create the checklist UI
+>3. No difficulties.
 
 -----
 
@@ -48,9 +48,9 @@ Sprint 3
 >3. Trying to make the score add up..
 
 ##### Luiz Cieslak
->1. 
->2. 
->3. 
+>1. I added the dynamic design of checklist tab
+>2. Work on News tab bugs
+>3. No difficulties.
 
 ##### Frank Fico
 >1.  
