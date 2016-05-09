@@ -70,4 +70,5 @@ Role: Scrum Master
 
 
 ### Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
+
+[Reflection] (https://goo.gl/yzOX5x)
