@@ -11,9 +11,9 @@ Sprint 3
 >3. Had some problem implementing quiz activity.
 
 ##### Frank Fico
->1. 
->2. 
->3. 
+>1. Made a major writeup full of sample questions to pick from for the quiz. Went over the information content to content, quality, and grammar.
+>2. Finalize the quiz questions.  Create a results page.
+>3. No issues.
 
 ##### Luiz Cieslak
 >1. Changed the Information Tab layout to GridView
@@ -30,9 +30,9 @@ Sprint 3
 >3.  No difficulties.
 
 ##### Frank Fico
->1.  
->2.  
->3. 
+>1.  Created and implemented a working results page for the quiz.
+>2.  Prepare for the demo come next week, work on documenting the development process.
+>3.  No issues.
 
 ##### Luiz Cieslak
 >1. I put a button to link to the quiz
@@ -54,9 +54,9 @@ Sprint 3
 >3. No difficulties.
 
 ##### Frank Fico
->1.  
->2.  
->3.  
+>1.  Worked on results tab bugs, fixed them as needed.
+>2.  Psych myself up for the demo come Wednesday, prepare talking points.
+>3.  No issues.
 
 
 -----
